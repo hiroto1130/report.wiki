@@ -5,4 +5,4 @@ report をまとめたwikiになります。
 |WWDC||
 |windows10||
 |GTMF||
-|debug||
+|debug|https://github.com/hiroto1130/report/wiki/debug|
