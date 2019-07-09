@@ -49,9 +49,9 @@ windows10のアップデートには上記に記述した通り３種類あり�
 余談ですが自分のパソコンのバージョン番号とビルド番号の簡単な確認の仕方は、[ Windows key ] と [R key]　の両方を押し、出てくる画面に [ winver ] と入れる事で、表示させる事ができます。
 
 ![](https://github.com/hiroto1130/image_preservation/blob/master/Windowskey_R1.png?raw=true)
-＊[ windows key ]　と [ R key ] を押したときの画面  
+[ windows key ]　と [ R key ] を押したときの画面  
 ![](https://github.com/hiroto1130/image_preservation/blob/master/Windowskey_R2.png?raw=true)
-＊[ winver ] 入力後画面
+[ winver ] 入力後画面
 
 現在の自分が使用するパソコンのバージョン番号とビルド番号は  
 
@@ -91,10 +91,10 @@ windows10のアップデートには上記に記述した通り３種類あり�
 の手順で設定ができます。
 これをすることで、スタートメニューの色を設定できる。
 
-＊黒に変更時
+黒に変更時
 ![](https://github.com/hiroto1130/image_preservation/blob/master/2019-06-22-18.png?raw=true)
 
-＊赤に変更時
+赤に変更時
 ![](https://github.com/hiroto1130/image_preservation/blob/master/2019-06-22-19.png?raw=true)
 
 ### Windowsアップデートの保留機能について
@@ -108,14 +108,14 @@ windows10のアップデートには上記に記述した通り３種類あり�
 システム -> クリップボード -> クリップボードの履歴 -> デバイス間で同期する をオン  
 これで、［CTRL］＋［V］のかわり［Windowsキー］＋［V］を押すと、クリップボード履歴がポップアップで表示され、好きな履歴を選んで貼り付けることができるようになります。
 
-＊実行結果
+実行結果
 ![](https://github.com/hiroto1130/image_preservation/blob/master/Windowskey_V1.png?raw=true)
 
 ### シンボル入力について
 
 ［Windowsキー］＋［ : ］で、たくさんのシンボルを含んだ絵文字パネルを表示させることができる機能です。
 
-＊実行結果
+実行結果
 ![](https://github.com/hiroto1130/image_preservation/blob/master/Windowskey_paint1.png?raw=true)
 ### マウスカスタマイズについて
 
