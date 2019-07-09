@@ -26,13 +26,11 @@ F10,F11でやっていることが少し違うので、この後の step ovre, i
 
 ![](https://github.com/hiroto1130/image_preservation/blob/master/break%20point/break_point2.png?raw=true)  
 
-
 一つ処理が進んで a , b , c の値が代入されたのが確認できると思います。  
 
 ![](https://github.com/hiroto1130/image_preservation/blob/master/break%20point/break_point3.png?raw=true)   
 
 １つ処理が進み、c = a + b の処理が行われ、c の値が 7 になったのが確認できると思います。   
-
 
 次に、break point の機能の１つの「**書き換え**」についての説明です。   
 break point を設置して コードを実行するまでは同じです。  
@@ -55,7 +53,6 @@ break point を設置して コードを実行するまでは同じです。
 
 では本題の、break point について。  
 berak point は簡単に言えば「**実行されているコードを一時的に止めて値を書き換え、確認をすることが出来る機能**」です。  
-
 
 ***
 
@@ -82,7 +79,6 @@ step over は１行単位で実行されます、しかし関数があった場�
 main の中に複数の関数が入っているのにその関数には飛ばずに処理が行われていることがわかると思います。  
 step over を使うことのメリットを簡潔に言うとは、呼び出し先のプロシージャまで追跡する必要がなく、ブレークポイントの設定されたプロシージャ内だけを追跡したい場合に便利な点です。
 
-
 ![](https://github.com/hiroto1130/image_preservation/blob/master/step%20ovre%20in%20out/step%20over%20,%20in%20,%20out%201%20.gif?raw=true)  
 
 #### step in について  
@@ -104,14 +100,83 @@ step out のメリットは、メインでは無い関数の動作チェック�
 ![](https://github.com/hiroto1130/image_preservation/blob/master/step%20ovre%20in%20out/step%20out.gif?raw=true)  
   
 ***
-## 自動変数・ローカル変数ウィンドウについて  
+## 	automatic variable・Local variable windowについて  
 
-### 自動変数について
+### automatic variable  について
+まず、automatic variable の表示方法について。  
+automatic variable はVSのメニューバーにあるデバッグのウィンドウの中に<span style="color: red; ">**デバッグ中のみ**</span>あります。  
 
-### ローカル変数ウィンドウについて
+上記のやり方がめんどくさい方は「 **ctrl** **+** **alt** **+** **V** **,** **A**」でも出せます、安心してください。もちろん<span style="color: red; ">**デバッグ中のみ**</span>です。
+
+こんな感じですね。  
+![](https://github.com/hiroto1130/image_preservation/blob/master/automatic%20variable/automatic%20variable%201.png?raw=true)
+
+次に automatic variable の機能について。  
+この機能は Local variable window とよく似ていますが、少し違います。  
+具体的には、Local variable window はそのコードに書かれてある変数全てを表示しますが、automatic variable は選択した行の変数とそのひとつ前で使われている変数しか表示しません。  
+と、言葉で書いてもわかりずらいので、以下の画像を見るとわかりやすいと思います。  
+
+Local variable window ではすべての変数が表示されていますが...  
+![](https://github.com/hiroto1130/image_preservation/blob/master/automatic%20variable/automatic%20variable%203.png?raw=true)  
+
+automatic variable は付近の変数しか表示していません。  
+![](https://github.com/hiroto1130/image_preservation/blob/master/automatic%20variable/automatic%20variable%202.png?raw=true)  
+
+最後に automatic variable のメリットについて。  
+この、automatic variable の機能のメリットは Local variable window と使い分けができるほか、必要以上の変数を見ることがないため、分かりやすい点です。  
+
+
+### Local variable windowについて 
+まず、Local variable window の表示方法について。  
+Local variable window はVSのメニューバーにあるデバッグのウィンドウの中に<span style="color: red; ">**デバッグ中のみ**</span>あります。  
+
+上記のやり方がめんどくさい方は「 **ctrl** **+** **alt** **+** **V** **,** **L**」でも出せます、安心してください。もちろん<span style="color: red; ">**デバッグ中のみ**</span>です。
+
+デバッグ中以外だと...
+![](https://github.com/hiroto1130/image_preservation/blob/master/local%20variable%20window/local%20variable%20window%201.png?raw=true)  
+
+デバッグ中だと...
+![](https://github.com/hiroto1130/image_preservation/blob/master/local%20variable%20window/local%20variable%20window%202.png?raw=true)   
+
+次に見方について。  
+表示すると下のような画面が出てきます。
+![](https://github.com/hiroto1130/image_preservation/blob/master/local%20variable%20window/local%20variable%20window%203.png?raw=true)
+
+F10を押して処理をすすめ、すべての値を変数を代入すれば、下の画像の様に値がしっかり代入されていることがわかるともいます。
+![](https://github.com/hiroto1130/image_preservation/blob/master/local%20variable%20window/local%20variable%20window%204.png?raw=true)  
+
+最後に Local variable window のメリットについて。  
+この機能のメリットは見た通りで、すべての変数に何が入っているのか、を確認することが出来ることです。 
 
 ***
 ## ウォッチ式について  
+まず、ウォッチ式の表示方法について。  
+ウォッチ式はVSのメニューバーにあるデバッグのウィンドウの中に<span style="color: red; ">**デバッグ中のみ**</span>あります。  
+
+上記のやり方がめんどくさい方は「 **ctrl** **+** **alt** **+** **W** **,** **1 or 2 or 3 or 4**」でも出せます、安心してください。もちろん<span style="color: red; ">**デバッグ中のみ**</span>です。
+
+デバッグ中には表示されてます。  
+
+![](https://github.com/hiroto1130/image_preservation/blob/master/watch/watch%201.png?raw=true)  
+
+次にウォッチ式の設定方法について。  
+ウォッチ式は自分が選択した変数の値だけを見ることが出来る機能です。  
+では、実際にウォッチ式を開くと以下の画像のような画面が表示されます。  
+
+![](https://github.com/hiroto1130/image_preservation/blob/master/watch/watch%202.png?raw=true)  
+
+今回は「HP」と「answre」の値を選択して表示させます。  
+
+![](https://github.com/hiroto1130/image_preservation/blob/master/watch/watch%203.png?raw=true)  
+
+「HP」「answre」の値が代入されたところまでtpばしてみます。  
+
+![](https://github.com/hiroto1130/image_preservation/blob/master/watch/watch%205.png?raw=true)  
+
+はい、しっかりと「HP」「answre」の変数の値のみ表示されていますね。  
+
+最後にウォッチ式のメリットについて。  
+ウォッチ式は自分の選択した変数のみを見ることが出来る為、変数を追いかける機能の中では一番使い勝手が良い機能だと思います。  
 
 
 ***
@@ -257,13 +322,13 @@ Immediate window は、VSのメニューバーにあるデバッグのウィン�
 上記の出し方がめんどくさい方は [ **Ctrl** **+** **alt** **+** **I** ] で出せますのでこちらを推奨。  
 
 ![](https://github.com/hiroto1130/image_preservation/blob/master/Immediate%20window/Immediate%20window.png?raw=true)  
-＊メニューバーのデバッグの....
+メニューバーのデバッグの....
 
 ![](https://github.com/hiroto1130/image_preservation/blob/master/Immediate%20window/Immediate%20window1.png?raw=true)  
-＊ウィンドウの中にあるImmediate windowを選択したら...
+ウィンドウの中にあるImmediate windowを選択したら...
 
 ![](https://github.com/hiroto1130/image_preservation/blob/master/Immediate%20window/Immediate%20window2.png?raw=true)  
-＊Immediate window が出てきた!!!
+Immediate window が出てきた!!!
 
 
 次に、Immediate window の使い方について。  
@@ -287,3 +352,10 @@ Immediateという言葉は「即時の」という意味を持っています�
 
 Immediate window は、知りたいこと・確認したいことを即時に知ることができるウィンドウです。  
 例を挙げるなら多くの変数を持っている関数でこの変数は度の値を持っているのかを確認するのによく使用されます。  
+
+
+
+
+
+
+
