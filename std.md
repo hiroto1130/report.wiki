@@ -1,6 +1,6 @@
-# std
+# std::cout
 ***
-## std の基本のコード?
+## std::cout の基本のコード?
 stdについて簡単にまとめてみました。  
 簡単に調べただけなので、指摘等お願いします。
 
@@ -8,7 +8,7 @@ stdについて簡単にまとめてみました。
 
 ![](https://github.com/hiroto1130/image_preservation/blob/master/std/std%201.png?raw=true)  
 
-### ヘッダについて  
+## ヘッダについて  
 
 使用するヘッダは
 - #include \<iostream\> 入出力関連ヘッダ
@@ -16,7 +16,7 @@ stdについて簡単にまとめてみました。
 
 の二種類です。  
 
-### 書き方の違いについて
+## 書き方の違いについて
 
 書き方の違いは以下の通りです。  
 
@@ -25,7 +25,7 @@ stdについて簡単にまとめてみました。
 |cout|console out|printf|
 |endl|end of line|\n|
 
-### 違いについて
+## 意味あいの違いについて
 
 |std|記号|c言語|C++|
 |:-|:-|:-|:-|
@@ -61,7 +61,7 @@ using namespace std;
 ## 名前空間の汚染について
 以下、殴り書きになりますがご了承ください。  
 後で、検証Code等を追加するので許して...  
-### using namespace stdの注意点  
+## using namespace stdの注意点  
 
 上のusing namespace std を利用すると名前空間の汚染が発生するそうです。  
 
@@ -74,7 +74,7 @@ using namespace std;
 
 ※分かりやすいようにここにcode追加します。  
 
-### 解決案(暫定的)
+## 解決案(暫定的)
 
 これは主に下記の三種類あります。  
 
@@ -148,3 +148,119 @@ std::cout は確かに冗長ですが、その分、 using namespace std を使�
 
 
 [参考サイト](https://marycore.jp/prog/cpp/de-using-namespace-std/)
+
+
+***
+# std::uniform_int_distribution
+
+## std::uniform_int_distribution の基本code
+
+以下の code が基本的な code になります。  
+基本はこれをコピペで大丈夫？かなと思います。  
+詳細はこの code の後に記述しています。    
+
+```
+#include <random>
+#include <iostream>
+
+int main()
+{
+	std::mt19937 mt{ std::random_device{}() };
+
+	std::uniform_int_distribution<int> dist(1, 100);
+
+	for (int i = 0; i != 10; ++i)
+	{
+		std::cout << dist(mt) << std::endl;
+	}
+}
+```
+
+## ヘッダについて
+
+std::uniform_int_distribution のヘッダは
+```
+#include \<random\>
+```
+になります。  
+
+## 書き方の違いについて
+
+
+## 真の乱数について
+
+C言語では srand でやっていましたが C++ では std::random_device で行けるそうです。  
+見てわかる通り std::random_device はクラスなのでインスタンス化して使用します。
+
+## 疑似乱数について
+
+疑似乱数とは、最初乱数（初期シード）から乱数っぽい値を計算してくれるアルゴリズム的なものです。
+そして、疑似乱数には...  
+
+- minstd_rand0
+- minstd_rand
+- mt19937
+- mt19937_64
+- ranlux24_base
+- ranlux48_base
+- ranlux24
+- ranlux48
+- knuth_b
+- default_random_engine
+
+これだけの種類があります。  
+※種類が多いので調べ次第コメント追加していきます。  
+上記のcodeでは mt19937 を使用しています。  
+使用方法は  
+ std::疑似乱数選択 変数名
+です。  
+なんか、見たサイト大体これ使ってたのよね...   
+
+## Distributionについて
+
+さて、このまま乱数を引っ張てくると、どうなるのかと言うと...
+
+![]()  
+
+こうなります。はい、乱数ですね(白目) 
+とまぁ、いつもは下記のcodeでやってる訳ですが C++ でも出てくる値を指定できるcodeがありました(歓喜)
+```
+int main(void)
+{
+        int i,j;
+
+        for (i=1; i<=10; i++) {
+                /* 乱数系列の変更 */
+                printf("seed:10 %2d回目  ",i);
+                srand(10);
+                /* 1～100の擬似乱数を10個発生 */
+                for (j=0; j<10; j++) {
+                        printf("%3d ",rand()%100+1);
+                }
+                printf("\n");
+        }
+        return 0;
+}
+```
+値を設定できるcodeの名前は ディストリビューション (Distribution) です!!  
+意味は、「 配分、分配 」とかです。  
+では実際に使用したコードが以下になります。  
+```
+std::uniform_int_distribution<int> dist(1, 100);
+```
+全体図は上記のcodeを参照。 
+ 
+codeの説明として
+- std::uniform_int_distribution は乱数を整数で返してくれる distribution です。  
+- <int> は好きな整数型を記入してください。  
+- dist(1, 100) は 変数名 (乱数として出す最小値 , 乱数として出す最高値) です。
+になります。  
+
+※浮動小数点は std::uniform_real_distribution<RealType> です。  
+
+
+
+
+
+
+
