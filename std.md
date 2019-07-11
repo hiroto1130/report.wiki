@@ -44,7 +44,6 @@ using namespace std;
 
 なので、基本は  
 ```php
-
 #include <iostream>  
 using namespace std;  
 
