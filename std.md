@@ -220,7 +220,7 @@ C言語では srand でやっていましたが C++ では std::random_device �
 
 さて、このまま乱数を引っ張てくると、どうなるのかと言うと...
 
-![]()  
+![](https://github.com/hiroto1130/image_preservation/blob/master/std/std%204.png?raw=true)  
 
 こうなります。はい、乱数ですね(白目) 
 とまぁ、いつもは下記のcodeでやってる訳ですが C++ でも出てくる値を指定できるcodeがありました(歓喜)
