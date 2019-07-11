@@ -11,9 +11,8 @@ stdについて簡単にまとめてみました。
 ### ヘッダについて  
 
 使用するヘッダは
-- #include "iostream" 入出力関連ヘッダ
-- #include "fstream"  ファイル入出力関連ヘッダ  
-※ <> だと、上手く表示出来なかったので "" を使っています。  
+- #include \<iostream\> 入出力関連ヘッダ
+- #include \<fstream\>  ファイル入出力関連ヘッダ  
 
 の二種類です。  
 
@@ -45,7 +44,7 @@ using namespace std;
 
 なので、基本は  
 
-#include "iostream"  
+#include \<iostream\>  
 using namespace std;  
 
 を使うのが一般的とか、サイトには書いてありました。  
