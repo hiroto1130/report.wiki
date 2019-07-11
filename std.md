@@ -43,10 +43,12 @@ using namespace std;
 上記のコードで、std 名前空間をデフォルトで参照可能（可視状態）にすることが出来ます。
 
 なので、基本は  
+```php
 
-#include \<iostream\>  
+#include <iostream>  
 using namespace std;  
 
+```
 を使うのが一般的とか、サイトには書いてありました。  
 
 ## 変数について
