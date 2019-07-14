@@ -180,7 +180,7 @@ int main()
 
 std::uniform_int_distribution のヘッダは
 ```
-#include \<random\>
+#include <random>
 ```
 になります。  
 
@@ -191,6 +191,7 @@ std::uniform_int_distribution のヘッダは
 
 C言語では srand でやっていましたが C++ では std::random_device で行けるそうです。  
 見てわかる通り std::random_device はクラスなのでインスタンス化して使用します。
+random_device は見た通り、読んだ通りの意味合いで、乱数を生成する機能です。
 
 ## 疑似乱数について
 
