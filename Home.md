@@ -7,3 +7,4 @@ report をまとめたwikiになります。
 |GTMF|https://github.com/hiroto1130/report/wiki/GTMF|
 |debug|https://github.com/hiroto1130/report/wiki/debug|
 |std|https://github.com/hiroto1130/report/wiki/std|
+|vim|https://github.com/hiroto1130/report/wiki/vim|
