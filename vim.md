@@ -91,7 +91,7 @@ $ git tag [TagName]                    # 現在のブランチの最新のコミ
 $ git tag [TagName] [branch]           # 指定したブランチの最後のコミットに対してtagを作成
 $ git tag [TagName] [commit]           # 指定したコミットに対してtagを作成
 $ git tag -a [TagName]                 # エディタが表示されメッセージを編集することができる
-$ git tag -a {TagName} -m [comment]    # メッセージもコマンド内で付けられる
+$ git tag -a [TagName] -m [comment]    # メッセージもコマンド内で付けられる
 $ git show [TagName]                   # Tagの情報を表示
 $ git tag -d [TagName]                 # Tagを削除
 $ git tag                              # Tag一覧の表示
