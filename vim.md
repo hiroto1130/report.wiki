@@ -110,3 +110,22 @@ $ git tag -d oldTag
 ```
 もともと存在したタグを削除する
 
+## コミット整理について
+
+#### git log --graph --oneline でlog の確認(SourceTreeならしなくてもいい)
+
+#### git rebase -i [CommitNumber] で開始地点を指定
+
+**行指定**  
+
+|指定|説明|日本語|
+|:-|:-|:-|
+|p, pick|use commit|コミットを利用する|
+|r, reword|use commit, but edit the commit message|コミットを利用する、でもコミットメッセージを編集|
+|e, edit|use commit, but stop for amending|コミットを利用する、でもコミットを修正する（ステージにあるが、git commit されていない状態）|
+|s, squash|use commit, but meld into previous commit|コミットを利用する、でも直前のコミットに統合|
+|f, fixup|like "squash", but discard this commit's log message|	squashと似ているが、コミットメッセージをを破棄する|
+|x, exec|run command (the rest of the line) using shell|この行の末尾に指定したシェルコマンドを実行|
+|d, drop|remove commit|	コミットを破棄する|
+
+
