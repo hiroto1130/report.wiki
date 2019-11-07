@@ -114,7 +114,56 @@ $ git tag -d oldTag
 
 #### git log --graph --oneline でlog の確認(SourceTreeならしなくてもいい)
 
+```
+// コマンド
+$ git log --graph --oneline
+
+// 選択しているブランチのlog
+* 978615a :art: Heroクラス以外にも対応するように引数の変更
+* 719e53d :art: enum を アッパーに変更
+* b25f593 :art: 入った値の比率が同じ時の処理を追加
+* e1efc10 :art: 座標を修正する関数を新規に作成
+* d48b32b :bug: バグりそうなコードを修正
+* 2f03733 :poop: 各頂点が斜めから入った時の座標修正の追加(#5)
+* 997c1a1 :construction: 当たり判定クラスの作成
+* 21c8b6e :sparkles: Collision.cpp Collision.h の追加
+* 63d8dbc :art: classのメンバ変数を var に変更
+* 89966cb :art: .cpp にクラスが書かれているのを .h に移動
+* de119d3 当たり判定ファイルの追加
+
+```
+
 #### git rebase -i [CommitNumber] で開始地点を指定
+
+```
+
+// ここでは[de119d3]のコミットを選択しています
+// 並び順が逆になっているので注意
+
+pick 89966cb :art: .cpp にクラスが書かれているのを .h に移動
+pick 63d8dbc :art: classのメンバ変数を var に変更
+pick 21c8b6e :sparkles: Collision.cpp Collision.h の追加
+pick 997c1a1 :construction: 当たり判定クラスの作成
+pick 2f03733 :poop: 各頂点が斜めから入った時の座標修正の追加(#5)
+pick d48b32b :bug: バグりそうなコードを修正
+pick e1efc10 :art: 座標を修正する関数を新規に作成
+pick b25f593 :art: 入った値の比率が同じ時の処理を追加
+pick 719e53d :art: enum を アッパーに変更
+pick 978615a :art: Heroクラス以外にも対応するように引数の変更
+pick daae723 :pencil: Doxygen コメントの追加
+
+# Rebase de119d3..daae723 onto de119d3 (11 commands)
+#
+# Commands:
+# p, pick <commit> = use commit
+# r, reword <commit> = use commit, but edit the commit message
+# e, edit <commit> = use commit, but stop for amending
+# s, squash <commit> = use commit, but meld into previous commit
+# f, fixup <commit> = like "squash", but discard this commit's log message
+# x, exec <command> = run command (the rest of the line) using shell
+# b, break = stop here (continue rebase later with 'git rebase --continue')
+
+```
 
 **行指定**  
 
